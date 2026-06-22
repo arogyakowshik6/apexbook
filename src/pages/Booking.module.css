@@ -1,0 +1,45 @@
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 20px;
+  align-items: start;
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.dualPanel {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.navRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.depositNote {
+  font-size: 12px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+  margin-bottom: 18px;
+  padding: 12px 14px;
+  background: var(--bg-panel);
+  border-left: 2px solid var(--cyan);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0;
+}
+.depositNote strong { color: var(--text-primary); }
+
+.depositAmount { color: var(--cyan) !important; font-family: var(--font-mono); }
+
+.submitBtn { margin-top: 18px; }
+
+@media (max-width: 1100px) {
+  .layout { grid-template-columns: 1fr; }
+  .dualPanel { grid-template-columns: 1fr; }
+}

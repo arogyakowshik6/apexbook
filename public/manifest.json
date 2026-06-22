@@ -1,0 +1,9 @@
+{
+  "short_name": "ApexBook",
+  "name": "ApexBook — Clinical Appointment OS",
+  "icons": [],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#020407",
+  "background_color": "#020407"
+}

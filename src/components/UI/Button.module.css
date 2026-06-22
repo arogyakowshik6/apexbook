@@ -1,0 +1,94 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  cursor: pointer;
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+  text-transform: uppercase;
+  position: relative;
+  overflow: hidden;
+  transition: background 0.2s, border-color 0.2s, color 0.2s, box-shadow 0.2s;
+  white-space: nowrap;
+}
+
+.btn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+/* Sizes */
+.sm  { font-size: 10px; padding: 7px 14px; }
+.md  { font-size: 11px; padding: 11px 20px; }
+.lg  { font-size: 12px; padding: 14px 28px; }
+.fullWidth { width: 100%; }
+
+/* Variants */
+.primary {
+  background: var(--cyan);
+  color: #000;
+  border-color: var(--cyan);
+}
+.primary:not(:disabled):hover {
+  background: var(--cyan-dim);
+  box-shadow: 0 0 20px rgba(0,229,255,0.25);
+}
+
+.outline {
+  background: transparent;
+  color: var(--cyan);
+  border-color: var(--cyan-border);
+}
+.outline:not(:disabled):hover {
+  background: var(--cyan-muted);
+  border-color: var(--cyan);
+}
+
+.ghost {
+  background: transparent;
+  color: var(--text-secondary);
+  border-color: var(--border-base);
+}
+.ghost:not(:disabled):hover {
+  background: var(--bg-hover);
+  color: var(--text-primary);
+  border-color: var(--border-strong);
+}
+
+.danger {
+  background: transparent;
+  color: var(--red);
+  border-color: rgba(255,59,92,0.3);
+}
+.danger:not(:disabled):hover {
+  background: var(--red-muted);
+  border-color: var(--red);
+}
+
+/* Spinner */
+.spinner {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border: 2px solid rgba(0,0,0,0.2);
+  border-top-color: #000;
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+}
+
+.primary .spinner {
+  border-color: rgba(0,0,0,0.15);
+  border-top-color: #000;
+}
+
+.outline .spinner,
+.ghost .spinner {
+  border-color: rgba(0,229,255,0.2);
+  border-top-color: var(--cyan);
+}
+
+@keyframes spin { to { transform: rotate(360deg); } }

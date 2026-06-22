@@ -1,0 +1,113 @@
+.filterRow {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.filterBtn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-base);
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  padding: 9px 16px;
+  border-radius: var(--radius-sm);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.filterBtn:hover {
+  border-color: var(--cyan-border);
+  color: var(--text-secondary);
+}
+
+.filterActive {
+  background: var(--cyan-muted);
+  border-color: var(--cyan);
+  color: var(--cyan);
+}
+
+.filterCount {
+  background: rgba(255,255,255,0.06);
+  padding: 1px 6px;
+  border-radius: 2px;
+  font-size: 9px;
+}
+.filterActive .filterCount {
+  background: rgba(0,229,255,0.15);
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 44px 20px;
+  text-align: center;
+}
+.emptyIcon { font-size: 26px; color: var(--text-muted); opacity: 0.4; }
+.empty p {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: var(--text-muted);
+  letter-spacing: 0.08em;
+}
+
+.tableWrap { overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; }
+.table th {
+  text-align: left;
+  padding: 10px 14px;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 600;
+  color: var(--text-muted);
+  letter-spacing: 0.07em;
+  border-bottom: 1px solid var(--border-base);
+  white-space: nowrap;
+}
+.table td {
+  padding: 12px 14px;
+  font-size: 12px;
+  color: var(--text-secondary);
+  border-bottom: 1px solid var(--border-dim);
+  white-space: nowrap;
+}
+.table tr:last-child td { border-bottom: none; }
+.table tr:hover td { background: var(--bg-hover); }
+
+.idCell { font-family: var(--font-mono); color: var(--cyan); font-size: 10px; }
+.mono { font-family: var(--font-mono); font-size: 11px; }
+.svcIcon { margin-right: 2px; }
+
+.chip {
+  display: inline-block;
+  padding: 2px 9px;
+  border-radius: 2px;
+  font-family: var(--font-mono);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+}
+.chipOk { background: var(--green-muted); color: var(--green); border: 1px solid var(--green-border); }
+.chipCancel { background: var(--red-muted); color: var(--red); border: 1px solid rgba(255,59,92,0.25); }
+
+.cancelBtn {
+  background: transparent;
+  border: 1px solid rgba(255,59,92,0.3);
+  color: var(--red);
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  padding: 4px 10px;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.cancelBtn:hover { background: var(--red-muted); }

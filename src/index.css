@@ -1,0 +1,137 @@
+/* ═══════════════════════════════════════════════════
+   APEXBOOK — GLOBAL STYLES
+   Technical / Terminal Aesthetic Design System
+   Font: JetBrains Mono + Space Grotesk
+════════════════════════════════════════════════════ */
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* Core Palette */
+  --bg-base:       #020407;
+  --bg-surface:    #060c12;
+  --bg-elevated:   #0a1220;
+  --bg-panel:      #0d1626;
+  --bg-hover:      #111e30;
+
+  /* Accent — Electric Cyan */
+  --cyan:          #00e5ff;
+  --cyan-dim:      #00b8d9;
+  --cyan-muted:    rgba(0, 229, 255, 0.12);
+  --cyan-glow:     rgba(0, 229, 255, 0.06);
+  --cyan-border:   rgba(0, 229, 255, 0.2);
+
+  /* Secondary Accent — Lime Green (terminal) */
+  --green:         #00ff87;
+  --green-dim:     #00cc6a;
+  --green-muted:   rgba(0, 255, 135, 0.1);
+  --green-border:  rgba(0, 255, 135, 0.2);
+
+  /* Semantic */
+  --red:           #ff3b5c;
+  --red-muted:     rgba(255, 59, 92, 0.1);
+  --amber:         #ffb300;
+  --amber-muted:   rgba(255, 179, 0, 0.1);
+
+  /* Text */
+  --text-primary:  #e8f4fd;
+  --text-secondary: #6b8aaa;
+  --text-muted:    #3a5570;
+  --text-code:     #00e5ff;
+
+  /* Borders */
+  --border-dim:    rgba(255, 255, 255, 0.04);
+  --border-base:   rgba(255, 255, 255, 0.07);
+  --border-strong: rgba(255, 255, 255, 0.12);
+
+  /* Fonts */
+  --font-mono:   'JetBrains Mono', 'Fira Code', monospace;
+  --font-sans:   'Space Grotesk', system-ui, sans-serif;
+
+  /* Radius — Sharp & Technical */
+  --radius-sm:   3px;
+  --radius-md:   6px;
+  --radius-lg:   10px;
+
+  /* Sizing */
+  --sidebar-w:   256px;
+  --topbar-h:    60px;
+}
+
+html, body {
+  height: 100%;
+  background: var(--bg-base);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: var(--text-muted); }
+
+/* ── Typography ── */
+h1, h2, h3, h4 { font-family: var(--font-sans); font-weight: 600; letter-spacing: -0.02em; }
+code, .mono { font-family: var(--font-mono); }
+
+/* ── Global Input Reset ── */
+input, textarea, select, button {
+  font-family: inherit;
+  font-size: inherit;
+  outline: none;
+  border: none;
+  background: none;
+}
+
+/* ── Selection ── */
+::selection { background: var(--cyan-muted); color: var(--cyan); }
+
+/* ── Utility ── */
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0,0,0,0); }
+
+/* ── Scanline overlay (subtle) ── */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent,
+    transparent 2px,
+    rgba(0, 0, 0, 0.03) 2px,
+    rgba(0, 0, 0, 0.03) 4px
+  );
+  pointer-events: none;
+  z-index: 9999;
+}
+
+/* ── Corner bracket decoration ── */
+.bracket-corner {
+  position: relative;
+}
+.bracket-corner::before,
+.bracket-corner::after {
+  content: '';
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border-color: var(--cyan-border);
+  border-style: solid;
+}
+.bracket-corner::before {
+  top: -1px; left: -1px;
+  border-width: 1px 0 0 1px;
+}
+.bracket-corner::after {
+  bottom: -1px; right: -1px;
+  border-width: 0 1px 1px 0;
+}
