@@ -1,0 +1,32 @@
+.page { display:flex; flex-direction:column; gap:20px; }
+.topRow { display:grid; grid-template-columns:280px 1fr; gap:20px; }
+.nowServing { background:var(--bg-elevated); border:1px solid var(--cyan-border); border-radius:var(--radius-md); padding:28px 20px; text-align:center; position:relative; overflow:hidden; }
+.nowServing::before { content:''; position:absolute; top:0;left:0;right:0;height:2px; background:linear-gradient(90deg,transparent,var(--cyan),transparent); }
+.nsLabel { font-family:var(--font-mono); font-size:9px; color:var(--text-muted); letter-spacing:.14em; margin-bottom:14px; }
+.nsToken { font-family:var(--font-mono); font-size:52px; font-weight:700; color:var(--cyan); line-height:1; text-shadow:0 0 24px rgba(0,229,255,.4); margin-bottom:10px; }
+.nsName { font-size:15px; font-weight:600; color:var(--text-primary); margin-bottom:4px; }
+.nsService { font-family:var(--font-mono); font-size:10px; color:var(--text-muted); }
+.nsPulse { position:absolute; inset:0; border:2px solid var(--cyan); border-radius:var(--radius-md); opacity:.2; pointer-events:none; }
+.nsEmpty { font-family:var(--font-mono); font-size:11px; color:var(--text-muted); letter-spacing:.08em; padding:20px 0; }
+.queueStats { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+.qStat { background:var(--bg-elevated); border:1px solid var(--border-base); border-radius:var(--radius-md); padding:16px; text-align:center; }
+.qStatLabel { font-family:var(--font-mono); font-size:9px; color:var(--text-muted); letter-spacing:.1em; margin-bottom:8px; }
+.qStatValue { font-family:var(--font-mono); font-size:26px; font-weight:700; }
+.callNextBtn { grid-column:1/-1; background:var(--cyan); color:#000; border:none; font-family:var(--font-mono); font-size:11px; font-weight:700; letter-spacing:.08em; padding:14px; border-radius:var(--radius-sm); cursor:pointer; transition:all .2s; }
+.callNextBtn:hover { background:var(--cyan-dim); box-shadow:0 0 20px rgba(0,229,255,.3); transform:translateY(-1px); }
+.queueList { display:flex; flex-direction:column; gap:8px; }
+.qItem { display:flex; align-items:center; gap:14px; padding:14px 16px; background:var(--bg-panel); border:1px solid var(--border-base); border-radius:var(--radius-sm); transition:all .2s; }
+.qItemActive { border-color:var(--cyan); background:var(--cyan-muted); }
+.qToken { font-family:var(--font-mono); font-size:16px; font-weight:700; color:var(--cyan); min-width:40px; }
+.qPos { font-family:var(--font-mono); font-size:11px; color:var(--text-muted); min-width:28px; }
+.qInfo { flex:1; }
+.qName { font-size:13px; font-weight:600; color:var(--text-primary); }
+.qService { font-family:var(--font-mono); font-size:9px; color:var(--text-muted); margin-top:2px; }
+.qWait { text-align:right; min-width:70px; }
+.qWaitVal { font-family:var(--font-mono); font-size:14px; font-weight:700; color:var(--amber); }
+.qWaitLabel { font-family:var(--font-mono); font-size:8px; color:var(--text-muted); letter-spacing:.06em; margin-top:2px; }
+.qChip { font-family:var(--font-mono); font-size:8px; font-weight:700; padding:3px 10px; border-radius:2px; letter-spacing:.06em; white-space:nowrap; }
+.qChipActive { background:var(--cyan-muted); color:var(--cyan); border:1px solid var(--cyan-border); }
+.qChipWait { background:var(--amber-muted); color:var(--amber); border:1px solid rgba(255,179,0,.3); }
+.empty { font-family:var(--font-mono); font-size:11px; color:var(--text-muted); text-align:center; padding:40px 20px; letter-spacing:.06em; }
+@media(max-width:900px){ .topRow{grid-template-columns:1fr;} .queueStats{grid-template-columns:repeat(3,1fr);} }

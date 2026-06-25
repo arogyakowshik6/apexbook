@@ -1,0 +1,31 @@
+.page { display:flex; flex-direction:column; gap:20px; }
+.summary { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+.summaryCard { border-radius:var(--radius-md); padding:20px; border:1px solid; }
+.summaryLabel { font-family:var(--font-mono); font-size:9px; color:var(--text-muted); letter-spacing:.1em; margin-bottom:10px; }
+.summaryValue { font-family:var(--font-mono); font-size:28px; font-weight:700; }
+.filterRow { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin-bottom:16px; }
+.fBtn { background:var(--bg-panel); border:1px solid var(--border-base); color:var(--text-muted); font-family:var(--font-mono); font-size:10px; font-weight:600; letter-spacing:.08em; padding:8px 14px; border-radius:var(--radius-sm); cursor:pointer; transition:all .2s; }
+.fBtn:hover { border-color:var(--cyan-border); color:var(--text-secondary); }
+.fActive { background:var(--cyan-muted); border-color:var(--cyan); color:var(--cyan); }
+.exportBtn { margin-left:auto; background:var(--green-muted); border:1px solid var(--green-border); color:var(--green); font-family:var(--font-mono); font-size:10px; font-weight:600; letter-spacing:.06em; padding:8px 16px; border-radius:var(--radius-sm); cursor:pointer; transition:all .2s; }
+.exportBtn:hover { background:rgba(0,255,135,.15); }
+.tableWrap { overflow-x:auto; }
+.table { width:100%; border-collapse:collapse; }
+.table th { text-align:left; padding:10px 14px; font-family:var(--font-mono); font-size:9px; font-weight:600; color:var(--text-muted); letter-spacing:.07em; border-bottom:1px solid var(--border-base); white-space:nowrap; }
+.table td { padding:12px 14px; font-size:12px; color:var(--text-secondary); border-bottom:1px solid var(--border-dim); white-space:nowrap; }
+.table tr:last-child td { border-bottom:none; }
+.table tr:hover td { background:var(--bg-hover); }
+.idCell { font-family:var(--font-mono); color:var(--cyan); font-size:10px; }
+.amount { font-family:var(--font-mono); font-weight:700; color:var(--text-primary); }
+.mono { font-family:var(--font-mono); font-size:11px; }
+.insuranceBadge { background:var(--bg-panel); border:1px solid var(--border-base); font-family:var(--font-mono); font-size:9px; padding:2px 8px; border-radius:2px; color:var(--text-secondary); }
+.chip { display:inline-block; padding:2px 9px; border-radius:2px; font-family:var(--font-mono); font-size:8px; font-weight:700; letter-spacing:.06em; }
+.chipPaid { background:var(--green-muted); color:var(--green); border:1px solid var(--green-border); }
+.chipPending { background:var(--amber-muted); color:var(--amber); border:1px solid rgba(255,179,0,.3); }
+.chipClaimed { background:var(--cyan-muted); color:var(--cyan); border:1px solid var(--cyan-border); }
+.claimBtn { background:var(--cyan-muted); border:1px solid var(--cyan-border); color:var(--cyan); font-family:var(--font-mono); font-size:9px; font-weight:700; letter-spacing:.05em; padding:4px 10px; border-radius:2px; cursor:pointer; transition:all .2s; }
+.claimBtn:hover { background:rgba(0,229,255,.2); }
+.receiptBtn { background:var(--green-muted); border:1px solid var(--green-border); color:var(--green); font-family:var(--font-mono); font-size:9px; font-weight:700; letter-spacing:.05em; padding:4px 10px; border-radius:2px; cursor:pointer; transition:all .2s; }
+.receiptBtn:hover { background:rgba(0,255,135,.2); }
+@media(max-width:900px){ .summary{grid-template-columns:1fr 1fr;} }
+@media(max-width:600px){ .summary{grid-template-columns:1fr;} }

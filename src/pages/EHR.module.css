@@ -1,0 +1,46 @@
+.page { display:flex; flex-direction:column; gap:20px; }
+.layout { display:grid; grid-template-columns:380px 1fr; gap:20px; align-items:start; }
+.left { display:flex; flex-direction:column; gap:16px; }
+.searchBar { display:flex; align-items:center; gap:8px; background:var(--bg-panel); border:1px solid var(--border-base); border-radius:var(--radius-sm); padding:9px 14px; margin-bottom:14px; }
+.searchIcon { font-size:16px; color:var(--text-muted); }
+.searchInput { background:none; border:none; outline:none; color:var(--text-primary); font-family:var(--font-mono); font-size:12px; flex:1; }
+.searchInput::placeholder { color:var(--text-muted); }
+.recordList { display:flex; flex-direction:column; gap:8px; }
+.recordItem { display:flex; align-items:center; gap:12px; padding:12px 14px; background:var(--bg-panel); border:1px solid var(--border-base); border-radius:var(--radius-sm); cursor:pointer; text-align:left; transition:all .2s; width:100%; }
+.recordItem:hover { border-color:var(--cyan-border); }
+.recordActive { border-color:var(--cyan); background:var(--cyan-muted); }
+.recAvatar { width:32px; height:32px; background:var(--cyan-muted); border:1px solid var(--cyan-border); border-radius:2px; display:flex; align-items:center; justify-content:center; font-family:var(--font-mono); font-size:10px; font-weight:700; color:var(--cyan); flex-shrink:0; }
+.recName { font-size:13px; font-weight:600; color:var(--text-primary); }
+.recId { font-family:var(--font-mono); font-size:9px; color:var(--text-muted); margin-top:2px; }
+.recBlood { font-family:var(--font-mono); font-size:11px; font-weight:700; color:var(--red); margin-left:auto; }
+.reminderRow { display:flex; align-items:center; justify-content:space-between; padding:12px 0; border-bottom:1px solid var(--border-dim); }
+.reminderRow:last-of-type { border-bottom:none; }
+.remLabel { font-family:var(--font-mono); font-size:11px; font-weight:600; color:var(--text-primary); letter-spacing:.06em; }
+.remSub { font-family:var(--font-mono); font-size:9px; color:var(--text-muted); margin-top:2px; }
+.toggle { width:40px; height:22px; background:var(--bg-panel); border:1px solid var(--border-base); border-radius:11px; cursor:pointer; position:relative; flex-shrink:0; transition:all .2s; }
+.toggleOn { background:var(--cyan-muted); border-color:var(--cyan); }
+.toggleDot { position:absolute; top:3px; width:14px; height:14px; border-radius:50%; background:var(--text-muted); }
+.toggleOn .toggleDot { background:var(--cyan); }
+.remNote { font-family:var(--font-mono); font-size:10px; color:var(--green); margin-top:14px; padding:9px 12px; background:var(--green-muted); border:1px solid var(--green-border); border-radius:var(--radius-sm); letter-spacing:.04em; }
+.ehrHeader { display:flex; align-items:center; gap:14px; margin-bottom:20px; padding-bottom:16px; border-bottom:1px solid var(--border-dim); }
+.ehrAvatar { width:48px; height:48px; background:var(--cyan-muted); border:1px solid var(--cyan-border); border-radius:4px; display:flex; align-items:center; justify-content:center; font-family:var(--font-mono); font-size:14px; font-weight:700; color:var(--cyan); flex-shrink:0; }
+.ehrName { font-size:16px; font-weight:700; color:var(--text-primary); }
+.ehrId { font-family:var(--font-mono); font-size:10px; color:var(--text-muted); margin-top:3px; }
+.ehrSyncBadge { margin-left:auto; font-family:var(--font-mono); font-size:9px; font-weight:700; color:var(--green); background:var(--green-muted); border:1px solid var(--green-border); padding:4px 10px; border-radius:2px; letter-spacing:.06em; }
+.ehrGrid { display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-bottom:20px; }
+.ehrCell { background:var(--bg-panel); border:1px solid var(--border-dim); border-radius:var(--radius-sm); padding:12px; }
+.ehrCellLabel { font-family:var(--font-mono); font-size:9px; color:var(--text-muted); letter-spacing:.08em; margin-bottom:5px; }
+.ehrCellVal { font-size:13px; font-weight:600; color:var(--text-primary); }
+.ehrSection { margin-bottom:16px; }
+.ehrSecLabel { font-family:var(--font-mono); font-size:9px; color:var(--text-muted); letter-spacing:.1em; margin-bottom:8px; }
+.tagRow { display:flex; gap:8px; flex-wrap:wrap; }
+.tag { font-family:var(--font-mono); font-size:10px; font-weight:600; padding:3px 10px; border-radius:2px; letter-spacing:.04em; }
+.tagNone { background:var(--green-muted); color:var(--green); border:1px solid var(--green-border); }
+.tagAllergy { background:var(--red-muted); color:var(--red); border:1px solid rgba(255,59,92,.3); }
+.tagCondition { background:var(--amber-muted); color:var(--amber); border:1px solid rgba(255,179,0,.3); }
+.ehrActions { display:flex; gap:10px; flex-wrap:wrap; margin-top:20px; padding-top:16px; border-top:1px solid var(--border-dim); }
+.actionBtn { background:var(--bg-panel); border:1px solid var(--border-base); color:var(--text-secondary); font-family:var(--font-mono); font-size:10px; font-weight:600; letter-spacing:.06em; padding:9px 16px; border-radius:var(--radius-sm); cursor:pointer; transition:all .2s; }
+.actionBtn:hover { border-color:var(--cyan-border); color:var(--cyan); }
+.actionBtnPrimary { background:var(--cyan); border:none; color:#000; font-family:var(--font-mono); font-size:10px; font-weight:700; letter-spacing:.08em; padding:9px 18px; border-radius:var(--radius-sm); cursor:pointer; transition:all .2s; }
+.actionBtnPrimary:hover { background:var(--cyan-dim); box-shadow:0 0 16px rgba(0,229,255,.25); }
+@media(max-width:1100px){ .layout{grid-template-columns:1fr;} }
